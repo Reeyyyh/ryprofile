@@ -31,7 +31,7 @@ export default function AboutSection() {
             </div>
 
             {/* MAIN GRID */}
-            <div className="grid lg:grid-cols-[35%_65%] gap-8 items-stretch">
+            <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,0.35fr)_minmax(0,0.65fr)] gap-6 items-stretch">
 
                 {/* LEFT CARD */}
                 <div
